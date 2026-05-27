@@ -1,0 +1,18 @@
+## Build output
+bin/
+obj/
+
+## Runtime artifacts
+*.db
+*.db-shm
+*.db-wal
+
+## User-specific files
+*.user
+.vs/
+.idea/
+*.suo
+
+## OS
+.DS_Store
+Thumbs.db
